@@ -86,7 +86,7 @@ Widget build(BuildContext context) {
       ),
       SizedBox(height: 15),
       TextField(
-        controller:  num1Controller,
+        controller:  num2Controller,
         keyboardType: TextInputType.number,
         decoration: InputDecoration(
           labelText: "Number 2",
